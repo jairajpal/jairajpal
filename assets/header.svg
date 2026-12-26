@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Jai Rajpal, AI Engineer, 5+ years in software engineering">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="#0B1020"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="132" font-size="76" font-weight="700" fill="#FFFFFF">Jai Rajpal</text>
+    <text x="66" y="192" font-size="34" font-weight="600" fill="#22D3EE">AI Engineer</text>
+    <text x="66" y="240" font-size="27" fill="#CBD5E1">5+ years in software engineering</text>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="4">
+    <path d="M740 90 C830 90 830 160 900 160"/><path d="M740 160.1 H900"/><path d="M740 230 C830 230 830 160 900 160"/>
+    <path d="M960 160 C1030 160 1030 90 1096 90"/><path d="M960 160.1 H1096"/><path d="M960 160 C1030 160 1030 230 1096 230"/>
+  </g>
+  <g fill="#0B1020" stroke="#22D3EE" stroke-width="5"><circle cx="728" cy="90" r="14"/><circle cx="728" cy="160" r="14"/><circle cx="728" cy="230" r="14"/></g>
+  <circle cx="930" cy="160" r="34" fill="#22D3EE"/><path d="M930 141 L935 155 L949 160 L935 165 L930 179 L925 165 L911 160 L925 155 Z" fill="#0B1020"/>
+  <g fill="#0B1020" stroke="#A78BFA" stroke-width="5"><circle cx="1108" cy="90" r="14"/><circle cx="1108" cy="160" r="14"/><circle cx="1108" cy="230" r="14"/></g>
+</svg>
