@@ -8,16 +8,7 @@ I build AI features inside real products: the data pipeline, the model integrati
 
 Cilory is a fashion e-commerce platform. I work on it at Dew Solutions, where I contributed to the recommendation system from event capture to the product query behind the results.
 
-```mermaid
-flowchart LR
-    A["Web and app<br/>7 shopper events"] --> B["MongoDB<br/>per customer or guest"]
-    B --> C["Scheduled job<br/>builds training CSVs"]
-    C --> D["Amazon S3"]
-    D --> E["AWS Personalize"]
-    E --> F["Recommended for you"]
-    E --> G["Similar viewed"]
-    E --> H["Frequently bought together"]
-```
+<img src="assets/pipeline.svg" alt="Shopper events go to MongoDB, a scheduled job builds training CSVs on Amazon S3, and AWS Personalize serves recommended for you, similar viewed and frequently bought together products" width="100%">
 
 - **Clickstream pipeline:** worked on real-time capture of product and category views, add-to-cart, wishlist, checkout, purchase and search clicks.
 - **Recommendations:** built customer profile data collection and extended the product query that serves three kinds of recommendations.
@@ -38,7 +29,7 @@ flowchart LR
 | **The Spot** | On-demand car services, UAE | Delivered the platform as backend developer |
 | **Raghav Tex** | Textile business management (personal project) | Full stack: Next.js, TypeScript, Express, PostgreSQL, live chat with Socket.IO |
 
-These are client or private products, so their code isn't linked here.
+The code for these projects isn't linked here.
 
 ## Open source: AI you can run yourself
 
