@@ -9,8 +9,8 @@
     <text x="66" y="240" font-size="27" fill="#CBD5E1">5+ years in software engineering</text>
   </g>
   <g fill="none" stroke="url(#line)" stroke-width="4">
-    <path d="M740 90 C830 90 830 160 900 160"/><path d="M740 160.1 H900"/><path d="M740 230 C830 230 830 160 900 160"/>
-    <path d="M960 160 C1030 160 1030 90 1096 90"/><path d="M960 160.1 H1096"/><path d="M960 160 C1030 160 1030 230 1096 230"/>
+    <path d="M740 90 C830 90 830 160 900 160"/><path d="M740 160 H900" stroke="#4FC3E8"/><path d="M740 230 C830 230 830 160 900 160"/>
+    <path d="M960 160 C1030 160 1030 90 1096 90"/><path d="M960 160 H1096" stroke="#8FB4F0"/><path d="M960 160 C1030 160 1030 230 1096 230"/>
   </g>
   <g fill="#0B1020" stroke="#22D3EE" stroke-width="5"><circle cx="728" cy="90" r="14"/><circle cx="728" cy="160" r="14"/><circle cx="728" cy="230" r="14"/></g>
   <circle cx="930" cy="160" r="34" fill="#22D3EE"/><path d="M930 141 L935 155 L949 160 L935 165 L930 179 L925 165 L911 160 L925 155 Z" fill="#0B1020"/>
